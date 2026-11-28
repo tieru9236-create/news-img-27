@@ -1,4 +1,5 @@
 import os
+import sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
@@ -51,8 +52,8 @@ def render_top1_illustrated_atlas_news27(output_path):
         {
             'cat': 'GLOBAL COMMERCE // BLACK FRIDAY',
             'cat_color': (180, 30, 30),
-            'headline': 'Global E-Commerce Tops  on Black Friday',
-            'stat': '.8B',
+            'headline': 'Global E-Commerce Tops $74B on Black Friday',
+            'stat': '$74.8B',
             'stat_lbl': 'Online Sales Record',
             'body': 'Mobile checkout volume surges 14% as autonomous AI comparison agents optimize holiday cart deals worldwide.',
             'source': 'REUTERS / ADOBE ANALYTICS'
@@ -105,8 +106,8 @@ def render_top1_illustrated_atlas_news27(output_path):
         {
             'cat': 'DECENTRALIZED FINANCE // ESCROWS',
             'cat_color': (25, 85, 155),
-            'headline': 'Solana Agent Escrow Volume Exceeds  Daily',
-            'stat': '.2M',
+            'headline': 'Solana Agent Escrow Volume Exceeds $15M Daily',
+            'stat': '$15.2M',
             'stat_lbl': 'Settled in USDC',
             'body': 'Autonomous task registries process over 50,000 algorithmic skill verifications with zero counterparty disputes.',
             'source': 'COINDESK'
